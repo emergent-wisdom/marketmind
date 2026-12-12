@@ -1,0 +1,300 @@
+{
+  "edition": "Market Mind, 12 December 2026",
+  "sourceCheckpoints": [
+    {
+      "revision": 1112,
+      "reviewBuild": null,
+      "processes": 1313,
+      "datedValues": 49511,
+      "forecastCuts": 292,
+      "answerLinks": 30
+    },
+    {
+      "revision": 1129,
+      "reviewBuild": "3bf5095",
+      "processes": 1459,
+      "datedValues": 60203,
+      "forecastCuts": 292,
+      "answerLinks": 30
+    },
+    {
+      "revision": 1139,
+      "reviewBuild": "a1cded5",
+      "processes": 1492,
+      "datedValues": 62070,
+      "forecastCuts": 292,
+      "answerLinks": 30
+    }
+  ],
+  "forecast": {
+    "cut": "cut.fc.p25.wbtc.btc-terminal-7d",
+    "reference": "2026-12-11T20:48:02Z",
+    "issued": "2026-12-11T20:54:00.837Z",
+    "deadline": "2026-12-18T20:48:02Z",
+    "windowSeconds": 900,
+    "boundariesPercent": [
+      -5,
+      5
+    ],
+    "unassessable": "unscored",
+    "reviewed": "2026-12-12T00:18:46Z",
+    "calculations": [
+      {
+        "step": "issued",
+        "down": 0.3242577837314825,
+        "middle": 0.41481175130869397,
+        "up": 0.2609304649598235
+      },
+      {
+        "step": "elapsedOnly",
+        "down": 0.321662922305559,
+        "middle": 0.41885861402814406,
+        "up": 0.259478463666297
+      },
+      {
+        "step": "reprice",
+        "down": 0.2733225792478644,
+        "middle": 0.4195516083286963,
+        "up": 0.3071258124234393
+      },
+      {
+        "step": "current",
+        "down": 0.269310187956804,
+        "middle": 0.4270571001834893,
+        "up": 0.30363271185970664
+      }
+    ]
+  },
+  "breadth": {
+    "start": "2026-12-11T20:45:14Z",
+    "end": "2026-12-12T00:17:28Z",
+    "reference": "WBTC",
+    "referenceRose": true,
+    "peers": [
+      {
+        "symbol": "AAVE",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "ARB",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "CRV",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "ENA",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "ETHFI",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "LINK",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": false
+      },
+      {
+        "symbol": "MORPHO",
+        "fixed": false,
+        "rose": false,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "PEPE",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "QNT",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "SHIB",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "UNI",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": false
+      },
+      {
+        "symbol": "WADA",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WAVAX",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WBCH",
+        "fixed": false,
+        "rose": false,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WBNB",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WCC",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WDOGE",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WETH",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WHBAR",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WHYPE",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": false
+      },
+      {
+        "symbol": "WLTC",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WNEAR",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WSOL",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": false
+      },
+      {
+        "symbol": "WSUI",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WTRX",
+        "fixed": false,
+        "rose": false,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WXLM",
+        "fixed": false,
+        "rose": true,
+        "trailedWBTC": false
+      },
+      {
+        "symbol": "WXRP",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": true
+      },
+      {
+        "symbol": "WZEC",
+        "fixed": true,
+        "rose": true,
+        "trailedWBTC": false
+      }
+    ]
+  },
+  "followUp": [
+    {
+      "number": 2,
+      "question": "Was the recovery led by WBTC?",
+      "status": "partial",
+      "summary": "The answer depends on the comparison set. WBTC outpaced five of the original ten peers and 22 of the wider 28. A few hours cannot establish a lasting recovery."
+    },
+    {
+      "number": 4,
+      "question": "Why did Asia gain three places in the top ten of the crypto adoption index?",
+      "status": "investigated",
+      "summary": "Vietnam, India and Pakistan stayed in the top ten from the 2021 to the 2022 edition. The Philippines, Thailand and China entered. The method also changed, which limits conclusions about actual adoption."
+    },
+    {
+      "number": 6,
+      "question": "Where might access change?",
+      "status": "partial",
+      "summary": "A restriction on a trading service can depend on the product and jurisdiction. The location of its customers does not follow from a token listing."
+    },
+    {
+      "number": 7,
+      "question": "Which isolated readings could change the forecast?",
+      "status": "partial",
+      "summary": "There is a competing estimate for the scale of price movements. More observations of use alone cannot settle the other judgments."
+    },
+    {
+      "number": 8,
+      "question": "Which changes are independent shocks?",
+      "status": "partial",
+      "summary": "Some apparent jumps are changes in judgment. The LINK and UNI estimates also describe the same custody incident. Counting both as separate shocks would duplicate evidence."
+    },
+    {
+      "number": 11,
+      "question": "How much WLFI did the restriction affect?",
+      "status": "partial",
+      "summary": "A balance can narrow the estimate, but it does not identify beneficial ownership or the amount that could have traded."
+    },
+    {
+      "number": 12,
+      "question": "Did the April 2026 collateral pledge cause WLFI sales?",
+      "status": "partial",
+      "summary": "The pledge secured borrowing. Establishing selling pressure would require evidence of a sale or liquidation."
+    },
+    {
+      "number": 14,
+      "question": "Did early holders sell when the estimated share of bitcoin held out of conviction fell from 72% to 48%?",
+      "status": "partial",
+      "summary": "Bitcoin supply grew so fast that even the upper estimate for the first period falls below the lower estimate for the second. These shares are reconstructions of motives."
+    },
+    {
+      "number": 15,
+      "question": "Did the later fall in that estimated share of bitcoin from 48% to 26% imply sales?",
+      "status": "partial",
+      "summary": "The possible coin amounts overlap once the timing within each interval is allowed to vary. The inferred shares cannot identify a sale."
+    }
+  ]
+}
