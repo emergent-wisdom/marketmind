@@ -1,12 +1,12 @@
-# Market Mind • 12 December 2026
+# Market Mind · 12 December 2026
 
-**Research edition · Local release candidate**
+**Research edition accompanying The Meaning Model**
 
-What changes when new evidence arrives before a forecast comes due? The forecast below was still open at the December review. The later calculations ask what the forecaster would say with new information. The issued record keeps the original probabilities.
+What should change when new evidence arrives before a forecast comes due? On 11 December the forecaster gave a gain of at least 5% a probability of 26.09%. On 12 December the same question drew an estimate of 30.36%, up 4.27 percentage points. The probability kept for scoring was **26.09%**.
 
 ## One question, four calculations
 
-Where would the dollar price of wrapped bitcoin (WBTC) finish seven days after the reference time of 20:48:02 UTC on 11 December 2026? A fall of at least 5% counts as down and a rise of at least 5% counts as up. The middle band excludes both endpoints. Only the last eligible observation in the 15 minutes ending at 20:48:02 UTC on 18 December counts. If there is none, the remainder is unscored.
+Where would the dollar price of wrapped bitcoin (WBTC) finish seven days after the reference time of 20:48:02 UTC on 11 December 2026? A fall of at least 5% counts as down. A rise of at least 5% counts as up. The middle band excludes both endpoints. Only the last eligible observation in the 15 minutes ending at 20:48:02 UTC on 18 December counts. If there is none, the question goes unscored.
 
 | Calculation | Down | Inside | Up |
 | --- | ---: | ---: | ---: |
@@ -17,11 +17,15 @@ Where would the dollar price of wrapped bitcoin (WBTC) finish seven days after t
 
 Only the first row was issued. The other three rows show the steps in the 12 December review. The order affects how much change each step accounts for. Rounding can move the total by 0.01 percentage points.
 
-The comparison group also mattered. Between 20:45:14 UTC on 11 December and 00:17:28 UTC on 12 December, all ten of the original peers rose. WBTC outpaced five of them. Of 28 eligible peers, 25 rose and WBTC outpaced 22. The wider set includes the first ten and excludes WBTC, two dollar tokens and a gold token. The first reading precedes the forecast reference time by 168 seconds. This comparison covers a little over three and a half hours.
+## Was WBTC leading the recovery?
+
+Over the same three hours, 32 minutes and 14 seconds, WBTC outpaced five of the original ten peers and seventeen of the eighteen added to the comparison. All ten original peers rose, as did fifteen of the eighteen additions. WBTC therefore outpaced 22 of 28 in the wider group. The two comparisons describe the same price movement. The choice of peers changes the answer.
+
+The interval ran from 20:45:14 UTC on 11 December to 00:17:28 UTC on 12 December. It began 168 seconds before the forecast reference time. The wider set excludes WBTC, two dollar tokens and a gold token.
 
 ## What you can inspect
 
-- [The December case](case.json) holds the four probability rows, the two comparison sets and a short account of each of the nine earlier questions the second review revisited. The review accounted for the change in the ranking. Eight other questions remained partly open. The peer records give membership and two yes/no observations per peer, so you can count the results without a price feed.
+- [The December case](case.json) holds the four probability rows, the two comparison sets and a short account of each of the nine earlier questions the second review revisited. The review marked the question about Asia’s representation in the top ten of an adoption index as investigated. Eight questions remained partly open. For instance, LINK and UNI shared a custody incident. Treating the two reports as independent shocks would count the same evidence twice. The peer records give membership and two yes/no observations per peer, so you can count the results without a price feed.
 - [The Meaning Model construction](market-mind.meaning-model.json) opens in a fresh store. Its graph contains 13 notes under one root. Start at `december.forecast` or `december.review` with access scope `public`. Find the issued distribution at `cut.fc.p25.wbtc.btc-terminal-7d` and the later calculations at `december.calculations`.
 - The construction includes 7,825 dated assessments of 100 assets on four 0–10 scales covering ledger, use, governance and meaning. The records retain the original value tags (`source`, `inferred`, `sketch`, `exploring`) and bounds where present. Read them as the model's judgments. Four additional series hold the peer counts. The edition has 405 processes including its root, and 7,829 dated values.
 - The construction retains all 292 distributions across 17 batches, including practice forecasts. Thirty answer links connect 30 forecasts to 23 outcome events. Several forecasts share an outcome. These counts do not measure accuracy or establish independent timestamps.
@@ -54,4 +58,4 @@ For a native import, use a local Meaning Model checkout with its server dependen
 node verify.mjs ../market-mind-inspection
 ```
 
-This also checks both hashes through the engine, reads back the model and graph, and prints the store path and hashes. Set `LIFE_SIM_STATE_FILE` to that printed file to inspect the model again. The export was built with Meaning Model 0.21.0-dev.0 (`a1cded5`). The same model and graph were verified on 0.19.0, 0.20.0 (`3bf5095`) and that development build.
+This also checks both hashes through the engine, reads back the model and graph, and prints the store path and hashes. Set `LIFE_SIM_STATE_FILE` to that printed file to inspect the model again. The export was built with Meaning Model 0.21.0-dev.0 (`a1cded5`). The model and graph hashes also match when imported with Meaning Model 0.24.0.
